@@ -5,5 +5,5 @@
 * Math
 * Loops
 * Variables
-* Color
+* [Color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color)
 * Text
