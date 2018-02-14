@@ -4,7 +4,7 @@
 * [Vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector)
 * [Math](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Math)
 * [Loops](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Loops)
-* [Logic]
+* [Logic](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Logic)
 * [Variables](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Variables)
 * [Color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color)
 * [Text](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Text)
