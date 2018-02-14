@@ -1,5 +1,5 @@
 # Glowscript Blocks Wiki
-* Shapes
+* [Shapes](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Shapes)
 * Graphs
 * Vector
 * Math
