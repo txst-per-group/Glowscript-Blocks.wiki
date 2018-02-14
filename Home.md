@@ -3,7 +3,7 @@
 * Graphs
 * Vector
 * Math
-* Loops
+* [Loops](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Loops)
 * Variables
 * [Color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color)
 * Text
