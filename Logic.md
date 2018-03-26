@@ -31,5 +31,5 @@ There are two boolean operations:
 
 Boolean algebra is a mathematical system that has two values:
 
-true
-false
+* true
+* false
