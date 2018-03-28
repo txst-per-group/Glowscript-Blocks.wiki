@@ -32,7 +32,7 @@ Here is a full list of attributes for a box. All 3D objects have all of these at
 
 **up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other.
 
-**color**: Color of object, as a red-green-blue (RGB) triple: vec(1,0,0) is the same as color.red, default = vec(1,1,1), which is color.white.
+**color**: Color of object. See 
 
 **texture**: You can specify a texture to apply to the object's surface. See the Textures documentation.
 
