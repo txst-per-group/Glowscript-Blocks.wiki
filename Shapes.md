@@ -28,23 +28,26 @@ Here is a full list of attributes for a box. All 3D objects have all of these at
 
 **axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other.
 
+**size**: The length, width, and height of the box; default = vec(1,1,1).
 
-size The length, width, and height of the box; default = vec(1,1,1).
+**up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other.
 
-up Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other.
+**color**: Color of object, as a red-green-blue (RGB) triple: vec(1,0,0) is the same as color.red, default = vec(1,1,1), which is color.white.
 
-color Color of object, as a red-green-blue (RGB) triple: vec(1,0,0) is the same as color.red, default = vec(1,1,1), which is color.white.
+**texture**: You can specify a texture to apply to the object's surface. See the Textures documentation.
 
-opacity Opacity of object, default = 1 (fully opaque); 0 is completely transparent.
+**opacity**: Opacity of object, default = 1 (fully opaque); 0 is completely transparent.
 
-shininess 0 to 1, default 0.6; governs the amount of specular reflections.
+**make trail**: 
 
-emissive If True, local and distant lights are ignored, and the brightness is governed by the object's own color. An example of its use is to put an emissive sphere at the location of a local_light, which looks like a glowing lamp. The default for emissive is False.
+**velocity**:
 
-visible If False, object is not displayed; e.g. mybox.visible = False
-Use mybox.visible = True to make the object visible again.
+**acc** (Acceleration):
 
-texture You can specify a texture to apply to the object's surface. See the Textures documentation.
+**mass**:
+
+**charge**:
+
 # sphere
 
 Here is an example of how to make a sphere:
