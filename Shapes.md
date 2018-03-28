@@ -1,4 +1,4 @@
-![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png)# Shapes
+#Shapes
 ### attributes
 
 ## box
@@ -9,6 +9,8 @@ mybox = box(   pos=vec(x0,y0,z0),
   size=vec(L,H,W) )
 
 The given position is in the center of the box, at (x0, y0, z0). This is different from cylinder, whose pos attribute is at one end of the cylinder. Just as with a cylinder, we can refer to the individual vector components of the box as mybox.pos.x, mybox.pos.y, and mybox.pos.z. For this box, we have mybox.axis = vec(1, 0, 0). Note that the axis of a box is just like the axis of a cylinder.
+
+![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png)#
 
 For a box that isn't aligned with the coordinate axes, additional issues come into play. The orientation of the length of the box is given by the axis:box
 
