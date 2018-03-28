@@ -1,6 +1,5 @@
-# Shapes
 
-## box
+# box
 
 Here is how to create a box object:
 
@@ -45,7 +44,7 @@ visible If False, object is not displayed; e.g. mybox.visible = False
 Use mybox.visible = True to make the object visible again.
 
 texture You can specify a texture to apply to the object's surface. See the Textures documentation.
-## sphere
+# sphere
 
 Here is an example of how to make a sphere:
 
@@ -81,7 +80,7 @@ texture You can specify a texture to apply to the object's surface. See the Text
 
 End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
 
-## arrow
+# arrow
 
 The arrow object has a straight box-shaped shaft with an arrowhead at one end. The following statement will display an arrow pointing parallel to the x axis, 5 units long:
 
@@ -112,7 +111,7 @@ No texture: Currently it is not possible to apply a texture to an arrow.
 
 End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
 
-## cylinder
+# cylinder
 
 
 cylinder
@@ -195,7 +194,7 @@ texture You can specify a texture to apply to the object's surface. See the Text
 
 End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
 
-## ring
+# ring
 
 The following statement creates a ring centered at location vec(3,0,1), with its axis pointing in the vec(0,1,0) direction, and with a thickness in that direction of 0.2 and a diameter of 1:
 
