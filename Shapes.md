@@ -24,11 +24,12 @@ With this statement, the width of the box will lie in a plane perpendicular to t
 
 Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
-pos Position: the center of the box; default = vec(0,0,0).
+**pos** (Position): the center of the box; default = vec(0,0,0).
+
+**axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other.
+
 
 size The length, width, and height of the box; default = vec(1,1,1).
-
-axis The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other.
 
 up Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other.
 
