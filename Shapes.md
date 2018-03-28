@@ -52,7 +52,7 @@ Here is an example of how to make a sphere:
 ball=sphere( pos=vec(1,2,1),
             size=3*vec(1,1,1) )
 
-![]http://www.glowscript.org/docs/GlowScriptDocs/images/VisualRef-4.gif#
+![](http://www.glowscript.org/docs/GlowScriptDocs/images/VisualRef-4.gif)
 
 This produces a sphere centered at location (1,2,1) with diameter = 3. If you specify unequal values for the components of size, you get an ellipsoid.
 
