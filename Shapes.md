@@ -5,7 +5,7 @@
 
 Here is how to create a box object:
 
-*box block*
+*box block image*
 
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png)#
 
@@ -33,15 +33,23 @@ Here is a full list of attributes for a box. All 3D objects have all of these at
 
 **opacity**: Opacity of object, default = 1 (fully opaque); 0 is completely transparent. Takes a 1 or 0 as an arguement.
 
-**make trail**: Creates a dissipating path following the object. There are 4 components. _make trail_ makes the trail visible, takes true or false as an argument. _type_ determines the shape of the trail, takes "curve" or "points" as an argument. _retain_ determines the length of the trail, takes a constant as an argument. _retain_: if retain=50, only the 50 most recently added points will be retained, takes a constant as an argument. _interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
+**make trail**: Creates a dissipating path following the object. There are 4 components. 
+
+_make trail_: Trail visibility. takes true or false as an argument. _type_ determines the shape of the trail, takes "curve" or "points" as an argument.
+
+_type_: Trail shape. Default is "curve", but can be "points".
+
+_retain_: Ff retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
+
+_interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
 
 **velocity**: Determines velocity of object (first derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
 **acc** (Acceleration): Determines acceleration of object (second derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-**mass**: Determines mass of object. Takes a constant as an arguement.
+**mass**: Determines mass of object. Takes a constant as an argument.
 
-**charge**: Determines charge of object. Takes a constant as an arguement.
+**charge**: Determines charge of object. Takes a constant as an argument.
 
 # sphere
 
