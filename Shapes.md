@@ -3,10 +3,7 @@
 
 Here is how to create a box object:
 
-mybox = box(   pos=vec(x0,y0,z0),
-  size=vec(L,H,W) )
-
-The given position is in the center of the box, at (x0, y0, z0). This is different from cylinder, whose pos attribute is at one end of the cylinder. Just as with a cylinder, we can refer to the individual vector components of the box as mybox.pos.x, mybox.pos.y, and mybox.pos.z. For this box, we have mybox.axis = vec(1, 0, 0). Note that the axis of a box is just like the axis of a cylinder.
+*box block*
 
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png)#
 
@@ -18,17 +15,13 @@ The axis attribute gives a direction for the length of the box, and the length, 
 
 You can rotate the box around its own axis by changing which way is "up" for the box, by specifying an up attribute for the box that is different from the up vector of the coordinate system:
 
-mybox = box( pos=vec(x0,y0,z0),              axis=vec(a,b,c),              size=vec(L,H,W),              up=vec(q,r,s) )
-
-With this statement, the width of the box will lie in a plane perpendicular to the (q,r,s) vector, and the height of the box will be perpendicular to the width and to the (a,b,c) vector.
-
 Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
-**pos** (Position): the center of the box; default = vec(0,0,0).
+**pos** (Position): the center of the box; default = vec(0,0,0). Takes a vector as an argument.
 
 **axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other.
 
-**size**: The length, width, and height of the box; default = vec(1,1,1).
+**size**: The length, width, and height of the box; default = vec(1,1,1). 
 
 **up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other.
 
