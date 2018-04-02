@@ -1,4 +1,6 @@
 
+***
+
 # box
 
 Here is how to create a box object:
@@ -9,15 +11,15 @@ Here is how to create a box object:
 
 For a box that isn't aligned with the coordinate axes, additional issues come into play. The orientation of the length of the box is given by the axis:box
 
-mybox = box(  pos=vec(x0,y0,z0),  axis=vec(a,b,c),  size=vec(L,H,W) )
-
 The axis attribute gives a direction for the length of the box, and the length, height, and width of the box are given as before.
 
 You can rotate the box around its own axis by changing which way is "up" for the box, by specifying an up attribute for the box that is different from the up vector of the coordinate system:
 
 Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
-**pos** (Position): the center of the box; default = vec(0,0,0). Takes a vector as an argument.
+**pos** (Position): the center of the box; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an arguement.
+***
+ as an argument.
 
 **axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other.
 
@@ -252,3 +254,6 @@ Use spring.visible = True to make the object visible again.
 End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
 
 No texture or opacity: Currently helixes, like curves, cannot be transparent, it is not possible to apply a texture, and it cannot be part of a compound object.
+***
+
+***
