@@ -3,10 +3,6 @@
 
 # box
 
-Here is how to create a box object:
-
-*box block image*
-
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png)#
 
 For a box that isn't aligned with the coordinate axes, additional issues come into play. The orientation of the length of the box is given by the axis:box
@@ -51,48 +47,47 @@ _interval_: If interval=10, a point is added to the trail only every 10th move o
 
 # sphere
 
-Here is an example of how to make a sphere:
-
-ball=sphere( pos=vec(1,2,1),
-            size=3*vec(1,1,1) )
-
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/VisualRef-4.gif)
 
 This produces a sphere centered at location (1,2,1) with diameter = 3. If you specify unequal values for the components of size, you get an ellipsoid.
 
 Here is a full list of attributes for a sphere. All 3D objects have all of these attributes, other than arrow and curve:
 
-pos Position: the center of the sphere; default = vec(0,0,0).
+Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
-size The length, width, and height of the sphere; default = vec(1,1,1).
+**pos** (Position): the center of the box; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-axis The axis points in the direction of the length of the sphere, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the sphere is size.x, not the magnitude of the axis.
+**axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-color Color of object, as a red-green-blue (RGB) triple: vec(1,0,0) is the same as color.red, default = vec(1,1,1), which is color.white.
+**size**: The length, width, and height of the box; default = vec(1,1,1). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an arguement.
 
-opacity Opacity of object, default = 1 (fully opaque); 0 is completely transparent.
+**up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-shininess 0 to 1, default 0.6; governs the amount of specular reflections.
+**color**: Color of object. Takes a [color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
 
-emissive If True, local and distant lights are ignored, and the brightness is governed by the object's own color. An example of its use is to put an emissive sphere at the location of a local_light, which looks like a glowing lamp. The default for emissive is False.
+**texture**: You can specify a texture to apply to the object's surface. Takes a Takes a [texture](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
 
-up Which side of the sphere is "up"; this has only a subtle effect on the 3D appearance of a sphere unless the cross section is not circular or a texture is applied; default = vec(0,1,0).
+**opacity**: Opacity of object, default = 1 (fully opaque); 0 is completely transparent. Takes a 1 or 0 as an arguement.
 
-visible If False, object is not displayed; e.g. ball.visible = False
-Use ball.visible = True to make the object visible again.
+**make trail**: Creates a dissipating path following the object. There are 4 components. 
 
-texture You can specify a texture to apply to the object's surface. See the Textures documentation.
+_make trail_: Trail visibility. takes true or false as an argument. _type_ determines the shape of the trail, takes "curve" or "points" as an argument.
 
-End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
+_type_: Trail shape. Default is "curve", but can be "points".
+
+_retain_: Ff retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
+
+_interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
+
+**velocity**: Determines velocity of object (first derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**acc** (Acceleration): Determines acceleration of object (second derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**mass**: Determines mass of object. Takes a constant as an argument.
+
+**charge**: Determines charge of object. Takes a constant as an argument.
 
 # arrow
-
-The arrow object has a straight box-shaped shaft with an arrowhead at one end. The following statement will display an arrow pointing parallel to the x axis, 5 units long:
-
-
-pointer = arrow(   pos=vec(0,2,1),
-  shaftwidth=1,
-  axis_and_length=vec(5,0,0) )
 
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/arrow_info.jpg)
 
@@ -113,6 +108,40 @@ Assigning shaftwidth = 0 makes it be the default (0.1 times the length of the ar
 If you specifically specify shaftwidth yourself, the only adjustment that is made is that headlength is adjusted so that it never gets longer than half the total length, so that the total length of the arrow is correct. This means that very short, thick arrows look similar to a thumbtack, with a nearly flat head.
 
 No texture: Currently it is not possible to apply a texture to an arrow.
+
+Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
+
+**pos** (Position): the center of the box; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**size**: The length, width, and height of the box; default = vec(1,1,1). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an arguement.
+
+**up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**color**: Color of object. Takes a [color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
+
+**texture**: You can specify a texture to apply to the object's surface. Takes a Takes a [texture](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
+
+**opacity**: Opacity of object, default = 1 (fully opaque); 0 is completely transparent. Takes a 1 or 0 as an arguement.
+
+**make trail**: Creates a dissipating path following the object. There are 4 components. 
+
+_make trail_: Trail visibility. takes true or false as an argument. _type_ determines the shape of the trail, takes "curve" or "points" as an argument.
+
+_type_: Trail shape. Default is "curve", but can be "points".
+
+_retain_: Ff retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
+
+_interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
+
+**velocity**: Determines velocity of object (first derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**acc** (Acceleration): Determines acceleration of object (second derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**mass**: Determines mass of object. Takes a constant as an argument.
+
+**charge**: Determines charge of object. Takes a constant as an argument.
 
 End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
 
@@ -141,15 +170,6 @@ rod = cylinder( pos=vec(0,2,1),                 axis=vec(1,0,0),
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/cylinder_info.jpg)
 
 The center of one end of this cylinder (pos) is at x=0, y=2, and z=1. Its axis lies along the x axis, vec(1,0,0), which points to the right (y points up, z points out of the screen toward you). The size or bounding box is 5 in the direction of the axis, so that the other end of the cylinder is at (5,2,1). The lateral size of the cylinder, the diameter, is 1. If you specify the size to be vec(3,1,2), the cylinder will have an elliptical cross section.
-
-JavaScript
-
-Here is the form to use in JavaScript (if you specify "JavaScript" in the header line of your program):
-
-var rod = cylinder( {pos:vec(0,2,1),
-   axis:vec(1,0,0), size:vec(5,1,1)} )
-
-Note the required "var" and required braces. Also, True and False are spelled true and false.
 
 Modifying attributes
 
