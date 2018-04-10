@@ -53,13 +53,11 @@ This produces a sphere centered at location (1,2,1) with diameter = 3. If you sp
 
 Here is a full list of attributes for a sphere. All 3D objects have all of these attributes, other than arrow and curve:
 
-Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
+**pos** (Position): the center of the sphere; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-**pos** (Position): the center of the box; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+**axis**: The axis points in the direction of the length of the sphere, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the sphere is size.x, not the magnitude of the axis. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-**axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
-
-**size**: The length, width, and height of the box; default = vec(1,1,1). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an arguement.
+**radius**: The radius of the sphere (the distance from the center to the surface of the sphere). Takes a constant as an argument.
 
 **up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
@@ -111,13 +109,19 @@ No texture: Currently it is not possible to apply a texture to an arrow.
 
 Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
-**pos** (Position): the center of the box; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+**pos** (Position): the center of the base of the tail; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-**axis**:The axis points in the direction of the length of the box, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the box is size.x, not the magnitude of the axis. An object's axis and up attributes are always perpendicular to each other. Changing the direction of axis also changes the direction of up so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+**axis**: Due to its typical uses for quantitative displays of vector quantities, the arrow object differs from the other 3D objects. There is no size attribute; the lateral dimensions are determined by shaftwidth. The attribute axis is used to specify the direction of the arrow object. For example, pointer.axis = vec(3,4,0) yields an arrow pointing in the direction of vec(3,4,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-**size**: The length, width, and height of the box; default = vec(1,1,1). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an arguement.
+**length**: The length, width, and height of the box; default = vec(1,1,1). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an arguement.
 
-**up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+**shaftwidth** By default, shaftwidth = 0.1*(length of arrow). Takes a constant as an argument.
+
+**headwidth** By default, headwidth = 2*shaftwidth. Takes a constant as an argument.
+
+**headlength** By default, headlength = 3*shaftwidth. Takes a constant as an argument.
+
+**up**: Which side of the arrow is "up". Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
 **color**: Color of object. Takes a [color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
 
@@ -147,9 +151,6 @@ End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid c
 
 # cylinder
 
-
-cylinder
-cylinder
 Studying this description of the cylinder object provides an overview of important aspects common to all of the GlowScript 3D objects, box, sphere, pyramid, etc. Additional details about how to orient an object using "axis" and "up" are found in the description of the box object.
 
 Here is an example of how to make a cylinder, naming it "rod" for future reference:
