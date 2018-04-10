@@ -5,12 +5,6 @@
 
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png)#
 
-For a box that isn't aligned with the coordinate axes, additional issues come into play. The orientation of the length of the box is given by the axis:box
-
-The axis attribute gives a direction for the length of the box, and the length, height, and width of the box are given as before.
-
-You can rotate the box around its own axis by changing which way is "up" for the box, by specifying an up attribute for the box that is different from the up vector of the coordinate system:
-
 Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
 **pos** (Position): the center of the box; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
