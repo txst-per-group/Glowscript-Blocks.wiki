@@ -33,7 +33,7 @@ _make trail_: Trail visibility. takes true or false as an argument. _type_ deter
 
 _type_: Trail shape. Default is "curve", but can be "points".
 
-_retain_: Ff retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
+_retain_: Retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
 
 _interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
 
@@ -73,7 +73,7 @@ _make trail_: Trail visibility. takes true or false as an argument. _type_ deter
 
 _type_: Trail shape. Default is "curve", but can be "points".
 
-_retain_: Ff retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
+_retain_: Retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
 
 _interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
 
@@ -135,7 +135,7 @@ _make trail_: Trail visibility. takes true or false as an argument. _type_ deter
 
 _type_: Trail shape. Default is "curve", but can be "points".
 
-_retain_: Ff retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
+_retain_: Retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
 
 _interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
 
