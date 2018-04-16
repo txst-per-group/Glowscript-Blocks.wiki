@@ -2,8 +2,10 @@
 ***
 
 # box
-
+<!---
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png =250)
+-->
+<img src="http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png" width=250 height=250>
 
 Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
@@ -80,8 +82,10 @@ _interval_: If interval=10, a point is added to the trail only every 10th move o
 **charge**: Determines charge of object. Takes a constant as an argument.
 
 # arrow
-
+<!---
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/arrow_info.jpg)
+-->
+<img src="http://www.glowscript.org/docs/GlowScriptDocs/images/arrow_info.jpg" width=400 height=250>
 
 Here is a full list of attributes for an arrow. All 3D objects have all of these attributes, other than arrow and curve:
 
@@ -143,8 +147,10 @@ Alternatively, you can specify the initial values of the attributes when creatin
 
 rod = cylinder( pos=vec(0,2,1),                 axis=vec(1,0,0),
                 size=vec(5,1,1) )
-
+<!---
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/cylinder_info.jpg)
+--->
+<img src="http://www.glowscript.org/docs/GlowScriptDocs/images/cylinder_info.jpg" width=400 height=250>
 
 The center of one end of this cylinder (pos) is at x=0, y=2, and z=1. Its axis lies along the x axis, vec(1,0,0), which points to the right (y points up, z points out of the screen toward you). The size or bounding box is 5 in the direction of the axis, so that the other end of the cylinder is at (5,2,1). The lateral size of the cylinder, the diameter, is 1. If you specify the size to be vec(3,1,2), the cylinder will have an elliptical cross section.
 
