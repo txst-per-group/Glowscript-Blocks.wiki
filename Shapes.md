@@ -3,7 +3,7 @@
 
 # box
 
-![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png = 250)#
+![](http://www.glowscript.org/docs/GlowScriptDocs/images/box_axis_up.png =250)
 
 Here is a full list of attributes for a box. All 3D objects have all of these attributes, other than arrow and curve:
 
