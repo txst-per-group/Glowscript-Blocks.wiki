@@ -252,17 +252,7 @@ pos Position: the center of one end of the helix; default = vec(0,0,0).
 size The length, width, and height of the helix; default = vec(1,1,1). Changing the size does not change the thickness.
 
 axis The axis points in the direction of the length of the helix, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the helix is size.x, not the magnitude of the axis.
-
-color Color of object, as a red-green-blue (RGB) triple: vec(1,0,0) is the same as color.red, default = vec(1,1,1), which is color.white.
-
-up Which side of the helix is "up"; default = vec(0,1,0).
-
-visible If False, object is not displayed; e.g. spring.visible = False
-Use spring.visible = True to make the object visible again.
-
-End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
-
-No texture or opacity: Currently helixes, like curves, cannot be transparent, it is not possible to apply a texture, and it cannot be part of a compound object.
+``
 ***
 
 ***
