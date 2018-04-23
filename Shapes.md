@@ -241,17 +241,37 @@ var spring = helix( pos=vec(0,2,1),
 
 ![](http://www.glowscript.org/docs/GlowScriptDocs/images/helix.jpg)
 
-The attribute thickness is the diameter of the cross section of the curve used to draw the helix; default is diameter/10.
+**pos** (Position): the center of the sphere; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-There is also a coils attribute, which is the number of coils; the default is 5.
+**axis**: The axis points in the direction of the length of the sphere, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the sphere is size.x, not the magnitude of the axis. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-Here is the rest of the attributes for a helix. All 3D objects have all of these attributes, other than arrow (which has axis_and_length instead of axis):
+**radius**: The radius of the sphere (the distance from the center to the surface of the sphere). Takes a constant as an argument.
 
-pos Position: the center of one end of the helix; default = vec(0,0,0).
+**up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-size The length, width, and height of the helix; default = vec(1,1,1). Changing the size does not change the thickness.
+**color**: Color of object. Takes a [color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
 
-axis The axis points in the direction of the length of the helix, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the helix is size.x, not the magnitude of the axis.
+**texture**: You can specify a texture to apply to the object's surface. Takes a Takes a [texture](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
+
+**opacity**: Opacity of object, default = 1 (fully opaque); 0 is completely transparent. Takes a 1 or 0 as an arguement.
+
+**make trail**: Creates a dissipating path following the object. There are 4 components. 
+
+_make trail_: Trail visibility. takes true or false as an argument. _type_ determines the shape of the trail, takes "curve" or "points" as an argument.
+
+_type_: Trail shape. Default is "curve", but can be "points".
+
+_retain_: Retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
+
+_interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
+
+**velocity**: Determines velocity of object (first derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**acc** (Acceleration): Determines acceleration of object (second derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
+
+**mass**: Determines mass of object. Takes a constant as an argument.
+
+**charge**: Determines charge of object. Takes a constant as an argument.
 ``
 ***
 
