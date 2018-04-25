@@ -152,55 +152,38 @@ rod = cylinder( pos=vec(0,2,1),                 axis=vec(1,0,0),
 --->
 <img src="http://www.glowscript.org/docs/GlowScriptDocs/images/cylinder_info.jpg" width=400 height=250>
 
-The center of one end of this cylinder (pos) is at x=0, y=2, and z=1. Its axis lies along the x axis, vec(1,0,0), which points to the right (y points up, z points out of the screen toward you). The size or bounding box is 5 in the direction of the axis, so that the other end of the cylinder is at (5,2,1). The lateral size of the cylinder, the diameter, is 1. If you specify the size to be vec(3,1,2), the cylinder will have an elliptical cross section.
+**pos** (Position): the center of the sphere; default = vec(0,0,0). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-Modifying attributes
+**axis**: The axis points in the direction of the length of the sphere, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the sphere is size.x, not the magnitude of the axis. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-You can modify the position attribute of the cylinder after it has been created, which has the effect of moving it immediately to the new position:
+**radius**: The radius of the sphere (the distance from the center to the surface of the sphere). Takes a constant as an argument.
 
-rod.pos=vec(15,11,9) # change (x,y,z)
-rod.pos.x=15 # change the x component
+**up**: Which side of the box is "up". An object's axis and up attributes are always perpendicular to each other. Changing the direction of up also changes the direction of axis so that the two directions always remain at right angles to each other. Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-If you create an object such as a cylinder without giving it a name such as rod, you can't refer to it later. This doesn't matter if you never intend to modify the object.
+**color**: Color of object. Takes a [color](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
 
-The bounding box: All of the 3D objects (except for arrow) can be thought of as being contained in a box whose size is specified by the size attribute. Changing the size corresponds to stretching or squeezing the box that contains the object. Setting size to vec(3,1,2) means that if the axis is in the x direction, vec(1,0,0), the bounding box will be 3 have a length of 3 in the x direction, a height of 1 in they y direction, and a depth of 2 in the z direction.
+**texture**: You can specify a texture to apply to the object's surface. Takes a Takes a [texture](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Color) as an argument.
 
-If you change the axis (rod.axis) to point in some direction other than in the x direction, you still specify the size attribute as though the axis were pointing to the right. In other words, when specifying the size, imagine that the object is aligned along the x axis even if you specify a different direction by setting the axis attribute. This is true for all the 3D objects (other than arrow).
+**opacity**: Opacity of object, default = 1 (fully opaque); 0 is completely transparent. Takes a 1 or 0 as an arguement.
 
-Specifying the color: Since we didn't specify a color for rod, the cylinder will be the default color, which is white (shown on a black background). After creating the cylinder, you can change its color. The following will change the color to blue:
+**make trail**: Creates a dissipating path following the object. There are 4 components. 
 
-rod.color = vec(0,0,1) # same as color.blue
+_make trail_: Trail visibility. takes true or false as an argument. _type_ determines the shape of the trail, takes "curve" or "points" as an argument.
 
-This uses the so-called RGB system for specifying colors in terms of fractions of red, green, and blue. (For details on choosing colors, see Specifying Colors.) You can set individual amounts of red, green, and blue, as colors are treated as though they were vectors, with x, y, and z components:
+_type_: Trail shape. Default is "curve", but can be "points".
 
-rod.color.x = 0.4
-rod.color.y = 0.7
-rod.color.z = 0.8
+_retain_: Retain=50, only the 50 most recently added points will be retained, takes a constant as an argument.
 
-Here is a full list of attributes for a cylinder. All 3D objects have all of these attributes, other than arrow and curve:
+_interval_: If interval=10, a point is added to the trail only every 10th move of the object. If interval is 0, no trail is shown. If trail_type is "points", the default interval = 1; interval must have a nonzero value because the points need to be accurately spaced in order to look right. If trail_type is "curve" (the default), and no interval is specified, updates to the trail are made every time a new image is rendered, typically about 30 to 60 times a second. This usually looks fine. Takes a constant as an argument.
 
-pos Position: the center of one end of the cylinder; default = vec(0,0,0).
+**velocity**: Determines velocity of object (first derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-size The length, width, and height of the cylinder; default = vec(1,1,1).
+**acc** (Acceleration): Determines acceleration of object (second derivative of motion). Takes a [vector](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector) as an argument.
 
-axis The axis points in the direction of the length of the cylinder, default = vec(1,0,0). Only the direction of the axis is meaningful, not its magnitude. The length of the cylinder is size.x, not the magnitude of the axis. Changing axis may change up, to ensure that axis and up are always perpendicular to each other.
+**mass**: Determines mass of object. Takes a constant as an argument.
 
-up Which side of the cylinder is "up"; this has only a subtle effect on the 3D appearance of a cylinder unless the cross section is not circular or a texture is applied; default = vec(0,1,0). Changing up may change axis, to ensure that axis and up are always perpendicular to each other.
+**charge**: Determines charge of object. Takes a constant as an argument.
 
-color Color of object, as a red-green-blue (RGB) triple: vec(1,0,0) is the same as color.red, default = vec(1,1,1), which is color.white.
-
-opacity Opacity of object, default = 1 (fully opaque); 0 is completely transparent.
-
-shininess 0 to 1, default 0.6; governs the amount of specular reflections.
-
-emissive If True, local and distant lights are ignored, and the brightness is governed by the object's own color. An example of its use is to put an emissive sphere at the location of a local_light, which looks like a glowing lamp. The default for emissive is False. (For JavaScript, specify true or false instead of True or False.)
-
-visible If false, object is not displayed; e.g. rod.visible = False
-Use rod.visible = True to make the object visible again. (For JavaScript, specify true or false instead of True or False.)
-
-texture You can specify a texture to apply to the object's surface. See the Textures documentation.
-
-End vs center: The pos attribute for arrow, cone, cylinder, helix, and pyramid corresponds to one end of the object, whereas for a box, ring, or sphere it corresponds to the center of the object.
 
 # ring
 
