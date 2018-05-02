@@ -13,10 +13,10 @@ There are six comparison operators. Each takes two inputs (normally numbers) and
 The six operators are: 
  - equals (=)
  - not equals (!=)
- - less than (<)
- - less than or equal (<=)
- - greater than (>)
- - greater than or equal (>=)
+ - less than (>)
+ - less than or equal (>=)
+ - greater than (<)
+ - greater than or equal (<=)
 # Booleans
 
 ## boolean operation
