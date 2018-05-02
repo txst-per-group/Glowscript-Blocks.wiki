@@ -11,18 +11,18 @@ There are six comparison operators. Each takes two inputs (normally numbers) and
 
 
 The six operators are: 
-*equals
-*not equals
-*less than
-*less than or equal
-*greater than
-*greater than or equal
+ - equals (=)
+ - not equals (!=)
+ - less than (<)
+ - less than or equal (<=)
+ - greater than (>)
+ - greater than or equal (>=)
 # Booleans
 
 ## boolean operation
 There are two boolean operations:
-*and
-*or
+ - and
+ - or
 "And" returns true if and only if both inputs are true, whereas "or" returns true if either input is true.
 ## not
 
