@@ -1,4 +1,4 @@
-
+# General rules for managing shapes blocks
 ***
 
 # box
