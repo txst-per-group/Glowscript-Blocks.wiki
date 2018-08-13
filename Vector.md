@@ -15,6 +15,9 @@ To perform a special vector operation involving two vectors, grab the double vec
 ## Colors of vector and number blocks
 Vector blocks are blue, and number blocks are turquoise. They are different colors to help the user keep track of the two different types of data.
 
+### Operation blocks are colored according to the data they output
+Regardless of whether there are one or two inputs into a vector operations block, or whether those inputs are vectors or numbers, the color of the main (or left-most block) indicates whether the output of an operation will be a vector or a scalar. For example, the result of a dot product of two vectors is a number, so the main block on top is turquoise. The result of a cross product of two vectors is a vector, so the main block on bottom is blue.
+
 
 
 [GlowScript help with vector operations](http://www.glowscript.org/docs/VPythonDocs/vector.html)
