@@ -3,6 +3,8 @@ There are six shapes blocks in GlowScript Blocks: _box_, _sphere_, _arrow_, _cyl
 
 Each shape has its own attributes. For example, _sphere_ has a radius, but _box_ does not; instead, it has three dimensions length, height, and width that determine its size and shape.
 
+To learn more about these attributes, go t
+
 ***
 
 # box
