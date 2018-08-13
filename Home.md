@@ -1,6 +1,10 @@
-# Glowscript Blocks Wiki
+# GlowScript Blocks Wiki
 
-Trinket blocks are subdivided into the following categories: 
+Overview of GlowScript Blocks
+
+* [Overview]()
+
+GlowScript Blocks are divided into the following categories: 
 
 * [Shapes](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Shapes)
 * [Graphs](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Graphs)
