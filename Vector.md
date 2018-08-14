@@ -26,7 +26,7 @@ To perform a special vector operation involving two vectors, grab the double vec
 ![double vec op block menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/vector/double_vec_op_block_menu.png)
 
 ### Operation blocks are colored according to the data they output
-Regardless of whether there are one or two inputs into a vector operations block, or whether those inputs are vectors or numbers, the color of the main (or left-most block) indicates whether the output of an operation will be a vector or a scalar. For example, the result of a dot product of two vectors is a number, so the main block on top is turquoise. The result of a cross product of two vectors is a vector, so the main block on bottom is blue.
+Regardless of whether there are one or two inputs into a vector operations block, the color of the main (or left-most block) indicates whether the output of an operation will be a vector or a scalar. In the example below, the result of a dot product of two vectors is a number, so the main block on top is turquoise. The result of a cross product of two vectors is a vector, so the main block on bottom is blue.
 
 ![colors of dot and cross product](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/vector/colors_of_dot_and_cross_product.png)
 
