@@ -13,17 +13,19 @@ Click the operator sign to select different options:
 ### Vectors and numbers
 The available operations in the menu will change according to the inputs that have been entered. The most efficient way (i.e., least number of mouse actions) to assemble an arithmetical operation involving one or more vectors is to **first** enter the inputs, and **then** select the operation.
 #### Valid combinations
-- number + number
-- number - number
-- number * number
-- number / number
-- number ^ number
-- vector + vector
-- vector - vector
-- vector * number
-- number * vector
-- vector / number
+The following operations are mathematically valid.
+- number + number (returns a number)
+- number - number (returns a number)
+- number * number (returns a number)
+- number / number (returns a number)
+- number ^ number (returns a number)
+- vector + vector (returns a vector)
+- vector - vector (returns a vector)
+- vector * number (returns a vector)
+- number * vector (returns a vector)
+- vector / number (returns a vector)
 #### Invalid combinations
+If the user attempts any of the following **invalid** mathematical operations, the operations available in the block menu will change according to the inputs that have been entered. For example, if the user attempts to divide a number by a vector, the vector will be accepted, but the *divide* symbol will be changed to *multiply*, which is valid. 
 - anything / vector
 - anything ^ vector
 - vector * vector
