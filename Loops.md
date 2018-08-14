@@ -1,4 +1,4 @@
-The *Loops* blocks for GlowScript Blocks are very similar to those in the original Google Blockly library. [Google Blockly help](https://github.com/google/blockly/wiki/Loops)
+The *Loops* blocks for GlowScript Blocks are very similar to those in the original Google Blockly library. [Google Blockly help for Loops](https://github.com/google/blockly/wiki/Loops)
 
 ## rate
 [GlowScript help for *rate*](http://www.glowscript.org/docs/VPythonDocs/rate.html)
