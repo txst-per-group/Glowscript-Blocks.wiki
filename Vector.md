@@ -13,15 +13,15 @@ Each component field can be filled with any combination of blocks that results m
 Vector blocks are blue, and number blocks are turquoise. They are different colors to help the user keep track of the two different types of data.
 
 ## Vector operations in the Vector menu
-Mathematical operations that are unique to vectors are listed in the **Vector** menu. Other mathematical operations that can be used with vectors, but which are **not** unique to vectors, are listed under the **Math** menu. For example, to add two vectors, use the addition block, which is found in the **Math** menu.
+Mathematical operations that are unique to vectors are listed in the **Vector** menu. Other mathematical operations that can be used with vectors, but which are **not** unique to vectors, are listed under the **Math** menu. For example, to add two vectors, use the addition block, which is found in the **Math** menu. 
 
 ### Special vector operations involving one vector
-To perform a special vector operation involving a single vector, grab the single vector operation block, and click on the operation name to see more operations.
+To perform a special vector operation involving a single vector, grab the single vector operation block, and click on the operation name to see more operations. The block includes a "shadow block" with a zero vector in it because a program with a vector operation without a vector to follow it would result in an error. 
 
 ![single vec op block menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/vector/single_vec_op_block_menu.png)
 
 ### Special vector operations involving two vectors
-To perform a special vector operation involving two vectors, grab the double vector operation block, and click on the operation name to see more operations.
+To perform a special vector operation involving two vectors, grab the double vector operation block, and click on the operation name to see more operations. The block includes two "shadow blocks" with zero vectors in them because a program with a vector operation without a vector to follow it would result in an error. 
 
 ![double vec op block menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/vector/double_vec_op_block_menu.png)
 
