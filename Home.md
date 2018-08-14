@@ -2,7 +2,8 @@
 
 Overview of GlowScript Blocks
 
-* [Overview]()
+* [Overview](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Overview)
+* [Why program with GlowScript Blocks?]()
 
 GlowScript Blocks are divided into the following categories: 
 
