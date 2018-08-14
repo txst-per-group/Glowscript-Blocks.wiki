@@ -51,8 +51,10 @@ The ! block returns the [factorial](https://en.wikipedia.org/wiki/Factorial) of 
 The 10^ block takes any number as input and returns [10 raised to the power](https://en.wikipedia.org/wiki/Power_of_10) of the input number.
 
 ## Trigonometry
-### trigonometric function
+### trigonometric functions
+The [trigonometric functions](https://en.wikipedia.org/wiki/Trigonometric_functions) block returns the sin, cos, tan, asin, acos, atan of any number. The functions asin, acos, and atan are [inverse trigonometric functions](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions). In the case of sin, cos, or tan, the input number is assumed to be in [radians](https://en.wikipedia.org/wiki/Radian). In the case of asin, acos, or atan, the output number is in radians. 
 ### radians
+The radians block takes a number of [degrees](https://en.wikipedia.org/wiki/Degree_(angle)) as input and returns the equivalent number of [radians](https://en.wikipedia.org/wiki/Radian). The menu inside the block can be changed to degrees, in which case the block takes a number of radians as input and returns the equivalent number of degrees.
 ## Miscellaneous
 ### special constant
 ### random fraction
