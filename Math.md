@@ -1,6 +1,6 @@
 # Math
 ## single number
-Enter an integer (positive, negative, or zero) or a decimal number. Fractions cannot be entered.
+Enter an integer (positive, negative, or zero) or a decimal number. Fractions cannot be entered in this block.
 ## double-input arithmetic
 Click the operator sign to select different options:
 - \+ add
