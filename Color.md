@@ -9,7 +9,7 @@ Click on the rectangle of color inside the color block to reveal some easily acc
 
 The body of the color block is blue, like the [vector block](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Vector#vector-block), because the color data is actually managed as a vector.
 
-In the example below, to print the colors white and red means to print the vector code for each color.
+In the example below, to print the colors *white* and *red* means to print the vector code for each color.
 
 ## texture
 Click on the current texture to reveal a menu of available textures.
