@@ -4,11 +4,11 @@
 Enter an integer (positive, negative, or zero) or a decimal number. Fractions cannot be entered in this block.
 ## double-input arithmetic
 Click the operator sign to select different options:
-- \+ add
-- \- subtract
-- \* multiply
-- / divide
-- ^ exponent
+- \+ (add)
+- \- (subtract)
+- \* (multiply)
+- / (divide)
+- ^ (exponent)
 
 ### Vectors and numbers
 The available operations in the menu will change according to the inputs that have been entered. The most efficient way (i.e., least number of mouse actions) to assemble an arithmetical operation involving one or more vectors is to **first** enter the inputs, and **then** select the operation.
@@ -26,6 +26,7 @@ The available operations in the menu will change according to the inputs that ha
 #### Invalid combinations
 - anything / vector
 - anything ^ vector
+- vector * vector
 - vector + number (or vice versa)
 - vector - number (or vice versa)
 ## - (negative)
