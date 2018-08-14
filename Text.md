@@ -1,7 +1,9 @@
 # Making Text
 ## quotes block
 Use the *quotes* block to create a string of text. 
+
 Examples:
+
 # Printing Text
 ## print
 [GlowScript help on print](http://www.glowscript.org/docs/GlowScriptDocs/text_output.html)
