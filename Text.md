@@ -5,6 +5,7 @@ Examples:
 # Printing Text
 ## print
 [GlowScript help on print](http://www.glowscript.org/docs/GlowScriptDocs/text_output.html)
+
 Examples:
 
 (print some words)
