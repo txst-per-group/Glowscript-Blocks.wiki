@@ -60,7 +60,8 @@ The radians block takes a number of [degrees](https://en.wikipedia.org/wiki/Degr
 ### special constant
 The special constant block provides quick access to commonly-used special mathematical constants: [pi](https://en.wikipedia.org/wiki/Pi), [e](https://en.wikipedia.org/wiki/E_(mathematical_constant)), [phi](https://en.wikipedia.org/wiki/Golden_ratio), [square root of 2](https://en.wikipedia.org/wiki/Square_root_of_2), and square root of one half.
 ### random fraction
-The random fraction generates a random decimal number between 0 and 1, including 0 but not 1
+The random fraction block generates a random decimal number between 0 and 1.
 ### math logic
+The math logic block evaluates the truth of the mathematical statement that is constructed and returns a Boolean `True` or `False`. The user inputs a number on the left and selects a condition using the pull-down menu on the right. 
 ### round
-
+The round block takes a number as input and [rounds](https://en.wikipedia.org/wiki/Rounding) it, returning the rounded number. The user can select *round*, *round up*, or *round down* using the block menu. If *round* is selected, the number will be rounded to the nearest integer.
