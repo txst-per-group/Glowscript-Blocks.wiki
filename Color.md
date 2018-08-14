@@ -1,6 +1,6 @@
 Colors are represented in GlowScript code as vectors, according to an [RGB model](https://en.wikipedia.org/wiki/RGB_color_model#Numeric_representations).
 
-## color picker block
+## color picker
 The *color picker* block is a visual representation of a set of three numbers that specify the color. 
 
 [GlowScript help on color](http://www.glowscript.org/docs/GlowScriptDocs/color.html)
