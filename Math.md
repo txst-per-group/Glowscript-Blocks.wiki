@@ -28,7 +28,7 @@ The available operations in the menu will change according to the inputs that ha
 - vector + number (or vice versa)
 - vector - number (or vice versa)
 ## negative
-This block outputs a quantity that is the additive inverse, or "opposite", of the input argument. The input may be a vector or a number.
+This block outputs a quantity that is the [additive inverse](https://en.wikipedia.org/wiki/Additive_inverse), or "opposite", of the input argument. The input may be a vector or a number.
 ## remainder
 This block performs the [modulo](https://en.wikipedia.org/wiki/Modular_arithmetic) operation between two numbers, producing the remainder when one number is divided by another.
 For example, 11 / 4 is 2 with a remainder of 3, so the block shown below would output 3.
