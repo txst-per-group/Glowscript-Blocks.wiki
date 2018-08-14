@@ -1,7 +1,9 @@
-Graphs are used to display information on a two-dimensional Cartesian graph (for example, velocity per time).
+Graphs are used to display information on a two-dimensional Cartesian graph.
 
 # Making a Graph
 ## graph display
-# Attributing a Graph
-## set
+## set series
 ## plot
+
+# Multiple graphs on one set of axes
+# Multiple graphs on multiple sets of axes
