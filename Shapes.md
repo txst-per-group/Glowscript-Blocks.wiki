@@ -22,6 +22,8 @@ The attribute is pre-loaded with default data for the unhidden attributes. The d
 
 ![Shape block showing default data for unhidden attributes](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/shape_with_default_data.png)
 
+## Editing data for shape attributes
+
 To edit the data in the attribute, click on the numbers and change them by typing a new number. 
 
 ![Click on data to edit](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/click_on_data_to_edit.png)
