@@ -6,31 +6,31 @@ Each GlowScript shape has its own set of attributes. For example, _sphere_ has a
 ## Showing attributes of a shape block
 Shape blocks have too many attributes to show at once because the block would become too large (vertically on the screen). The attributes are initially hidden. To view a shape's attributes, click on the (+) sign on the block.
 
-![Plus sign on shape block](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/plus_sign_on_shape.png)
+![Plus sign on shape block](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/plus_sign_on_shape.png)
 
 The attributes menu appears below the (+) sign. 
 
-![Click on the plus sign to see the attributes menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/click_on_plus_see_attr.png)
+![Click on the plus sign to see the attributes menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/click_on_plus_see_attr.png)
 
 Attributes can then be dragged over into the white area and attached to the bottom of the chain. As the attributes are brought over, the block itself expands to show the additional attributes.
 
-![Drag attributes over to make them appear on the block](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/drag_attr_over.png)
+![Drag attributes over to make them appear on the block](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/drag_attr_over.png)
 
 Click on the (+) sign again to hide the attributes menu. 
 
 The attribute is pre-loaded with default data for the unhidden attributes. The default data for any attribute for any shape is described in the [GlowScript documentation](http://www.glowscript.org/docs/VPythonDocs/index.html) for that shape.
 
-![Shape block showing default data for unhidden attributes](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/shape_with_default_data.png)
+![Shape block showing default data for unhidden attributes](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/shape_with_default_data.png)
 
 ## Editing data for shape attributes
 
 To edit the data in the attribute, click on the numbers and change them by typing a new number. 
 
-![Click on data to edit](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/click_on_data_to_edit.png)
+![Click on data to edit](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/click_on_data_to_edit.png)
 
 Or, another block, like a variable block, that has been assigned a numerical value can be dragged into that spot inside the attribute data block. 
 
-![Drag a variable block into the data field](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/drag_var_block_into_attr_field.png)
+![Drag a variable block into the data field](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/drag_var_block_into_attr_field.png)
 
 ## Custom attributes
 GlowScript directly interprets the _pos_ attribute as the position of the shape, but it does *not* directly interpret the attributes _vel_ (velocity), _acc_ (acceleration), _mass_, or _charge_ (electric charge) without any additional input from the user. These attributes are commonly needed in physics simulations, so they have been provided.
