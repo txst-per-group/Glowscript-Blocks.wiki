@@ -21,4 +21,8 @@ The *scene color* block sets the color of the background in the 3D object displa
 
 A numerical vector can also be attached to the *scene color* block in place of the *color picker* block. Use this option if you know the RGB code for the precise color you want, especially if this color is not available in the *color picker* block.
 
+Example:
+
+This RGB vector results in a raspberry-beret color.
+
 [GlowScript help on scene / canvas](http://www.glowscript.org/docs/GlowScriptDocs/canvas.html)
