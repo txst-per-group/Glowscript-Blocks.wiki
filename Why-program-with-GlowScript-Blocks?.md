@@ -1,5 +1,3 @@
-# Why program with GlowScript blocks?
-
 Programming with blocks has some advantages and some disadvantages, which are listed below. The blocks are designed to teach a beginner about some fundamental concepts that are used when giving commands to a computer. We connected the blocks with GlowScript so that the beginner can see direct, intuitive feedback about whether their program is working properly. The blocks were not designed for someone to use forever; they are meant to meet a temporary developmental need for beginning programmers and to be replaced with code when the programmer is ready. We truly believe that these blocks will be helpful and fun!
 
 ## Advantages of programming with GlowScript Blocks
