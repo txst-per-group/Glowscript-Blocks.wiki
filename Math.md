@@ -1,4 +1,5 @@
 # Math
+[GlowScript help with math functions](http://www.glowscript.org/docs/VPythonDocs/math.html)
 ## single number
 Enter an integer (positive, negative, or zero) or a decimal number. Fractions cannot be entered in this block.
 ## double-input arithmetic
@@ -40,24 +41,26 @@ The absolute block returns the [absolute value](https://en.wikipedia.org/wiki/Ab
 ### - (negative)
 This block outputs a quantity that is the [additive inverse](https://en.wikipedia.org/wiki/Additive_inverse), or "opposite", of the input argument. The input may be a vector or a number.
 ### ln
-The ln block returns the [natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm) of a non-negative (zero or positive) number.
+The *ln* block returns the [natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm) of a non-negative (zero or positive) number.
 ### log10
-The log10 returns the base ten logarithm, or [common logarithm](https://en.wikipedia.org/wiki/Common_logarithm) of a non-negative (zero or positive) number. 
+The *log10* returns the base ten logarithm, or [common logarithm](https://en.wikipedia.org/wiki/Common_logarithm) of a non-negative (zero or positive) number. 
 ### e^
-The e^ block takes any number as input and returns the [mathematical constant e](https://en.wikipedia.org/wiki/E_(mathematical_constant)) raised to the power of the input number.
+The *e^* block takes any number as input and returns the [mathematical constant e](https://en.wikipedia.org/wiki/E_(mathematical_constant)) raised to the power of the input number.
 ### !
-The ! block returns the [factorial](https://en.wikipedia.org/wiki/Factorial) of the input number. The input must be a non-negative integer (i.e., 0, 1, 2, 3...)
+The *!* block returns the [factorial](https://en.wikipedia.org/wiki/Factorial) of the input number. The input must be a non-negative integer (i.e., 0, 1, 2, 3...)
 ### 10^
-The 10^ block takes any number as input and returns [10 raised to the power](https://en.wikipedia.org/wiki/Power_of_10) of the input number.
+The *10^* block takes any number as input and returns [10 raised to the power](https://en.wikipedia.org/wiki/Power_of_10) of the input number.
 
 ## Trigonometry
 ### trigonometric functions
-The [trigonometric functions](https://en.wikipedia.org/wiki/Trigonometric_functions) block returns the sin, cos, tan, asin, acos, atan of any number. The functions asin, acos, and atan are [inverse trigonometric functions](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions). In the case of sin, cos, or tan, the input number is assumed to be in [radians](https://en.wikipedia.org/wiki/Radian). In the case of asin, acos, or atan, the output number is in radians. 
+The [trigonometric functions](https://en.wikipedia.org/wiki/Trigonometric_functions) block returns the *sin*, *cos*, *tan*, *asin*, *acos*, *atan* of any number. The functions *asin*, *acos*, and *atan* are [inverse trigonometric functions](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions). In the case of *sin*, *cos*, or *tan*, the input number is assumed to be in [radians](https://en.wikipedia.org/wiki/Radian). In the case of *asin*, *acos*, or *atan*, the output number is in radians. 
 ### radians
 The radians block takes a number of [degrees](https://en.wikipedia.org/wiki/Degree_(angle)) as input and returns the equivalent number of [radians](https://en.wikipedia.org/wiki/Radian). The menu inside the block can be changed to degrees, in which case the block takes a number of radians as input and returns the equivalent number of degrees.
 ## Miscellaneous
 ### special constant
+The special constant block provides quick access to commonly-used special mathematical constants: [pi](https://en.wikipedia.org/wiki/Pi), [e](https://en.wikipedia.org/wiki/E_(mathematical_constant)), [phi](https://en.wikipedia.org/wiki/Golden_ratio), [square root of 2](https://en.wikipedia.org/wiki/Square_root_of_2), and square root of one half.
 ### random fraction
+The random fraction generates a random decimal number between 0 and 1, including 0 but not 1
 ### math logic
 ### round
 
