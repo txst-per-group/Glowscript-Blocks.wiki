@@ -50,25 +50,25 @@ _charge_ requires a single number input and has the default value `0`.
 # Specific shapes
 ## box
 
-GlowScript help on [_box_](http://www.glowscript.org/docs/GlowScriptDocs/box.html)
+[GlowScript help for _box_](http://www.glowscript.org/docs/GlowScriptDocs/box.html)
 
 ## sphere
 
-GlowScript help on [_sphere_](http://www.glowscript.org/docs/GlowScriptDocs/sphere.html)
+[GlowScript help for _sphere_](http://www.glowscript.org/docs/GlowScriptDocs/sphere.html)
 
 ## arrow
 
-GlowScript help on [_arrow_](http://www.glowscript.org/docs/GlowScriptDocs/arrow.html)
+[GlowScript help for _arrow_](http://www.glowscript.org/docs/GlowScriptDocs/arrow.html)
 
 ## cylinder
 
-GlowScript help on [_cylinder_](http://www.glowscript.org/docs/GlowScriptDocs/cylinder.html)
+[GlowScript help for _cylinder_](http://www.glowscript.org/docs/GlowScriptDocs/cylinder.html)
 
 ## ring
 
-GlowScript help on [_ring_](http://www.glowscript.org/docs/GlowScriptDocs/ring.html)
+[GlowScript help for _ring_](http://www.glowscript.org/docs/GlowScriptDocs/ring.html)
 
 ## helix
 
-GlowScript help on [_helix_](http://www.glowscript.org/docs/GlowScriptDocs/helix.html)
+[GlowScript help for _helix_](http://www.glowscript.org/docs/GlowScriptDocs/helix.html)
 
