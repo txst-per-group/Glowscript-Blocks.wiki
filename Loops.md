@@ -22,6 +22,7 @@ The end of the loop having been reached, control goes back to step 2.
 When the loop completes, any subsequent blocks (not shown) would be run. In our example, the loop would end after some number of random numbers in the range 1 to 6 had been printed, and the variable total would hold the sum of these numbers, which would be guaranteed to be at least 30.
 
 For more information, see https://en.wikipedia.org/wiki/While_loop.
+
 ## count with
 The count with block (called a for loop in most programming languages) advances a variable from the first value to the second value by the increment amount (third value), running the body once for each value. For example, the following program prints the numbers 1, 3, and 5.
 
@@ -31,7 +32,6 @@ As shown by the two following loops, each of which prints the numbers 5, 3, and 
 
 
 # Loop Termination Blocks
-## break out of loop & continue with next iteration
 ### break out of loop
 The break out of loop block provides an early exit from a loop. The following program prints "alpha" on the first iteration and "breaks out" of the loop on the second iteration when the loop variable is equal to "beta". The third item in the list is never reached.
 
