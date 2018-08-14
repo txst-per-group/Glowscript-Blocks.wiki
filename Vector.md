@@ -20,4 +20,4 @@ Regardless of whether there are one or two inputs into a vector operations block
 
 
 
-[GlowScript help with vector operations](http://www.glowscript.org/docs/VPythonDocs/vector.html)
+[GlowScript help for vector operations](http://www.glowscript.org/docs/VPythonDocs/vector.html)
