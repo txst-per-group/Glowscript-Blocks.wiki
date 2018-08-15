@@ -30,7 +30,11 @@ To edit the data in the attribute, click on the numbers and change them by typin
 
 Or, another block, like a variable block, that has been assigned a numerical value can be dragged into that spot inside the attribute data block. 
 
-![Drag a variable block into the data field](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/drag_var_block_into_attr_field.png)
+![Drag a variable number block into the data field](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/drag_var_block_into_attr_field_number.png)
+
+If the attribute is a vector, then a variable that has been assigned to a vector can be dragged into that attribute spot on the shape block. 
+
+![Drag a variable vector block into the data field](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/drag_var_block_into_attr_field_vector.png)
 
 ## Custom attributes
 GlowScript directly interprets the _pos_ attribute as the position of the shape, but it does *not* directly interpret the attributes _vel_ (velocity), _acc_ (acceleration), _mass_, or _charge_ (electric charge) without any additional input from the user. These attributes are commonly needed in physics simulations, so they have been provided.
