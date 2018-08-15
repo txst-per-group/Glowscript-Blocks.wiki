@@ -12,4 +12,7 @@ The *rate* block **must** be included for any loop that involves redrawing 3D ob
 [GlowScript help for *rate*](http://www.glowscript.org/docs/VPythonDocs/rate.html)
 
 ## count with
-Currently the *count with* block works only when the counting increment (the last input) is a whole number. We are working to resolve the issue.
+
+![count with block](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/loops/count_with_block.png)
+
+Currently the *count with* block works only when the counting increment (the last input, after 'by') is a whole number. We are working to resolve the issue.
