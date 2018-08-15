@@ -37,7 +37,7 @@ If the attribute is a vector, then a variable that has been assigned to a vector
 ![Drag a variable vector block into the data field](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/shapes/drag_var_block_into_attr_field_vector.png)
 
 ## Custom attributes
-GlowScript directly interprets the _pos_ attribute as the position of the shape, but it does *not* directly interpret the attributes _vel_ (velocity), _acc_ (acceleration), _mass_, or _charge_ (electric charge) without any additional input from the user. These attributes are commonly needed in physics simulations, so they have been provided.
+GlowScript directly interprets the _pos_ attribute as the position of the shape, but it does *not* directly interpret the attributes _vel_ (velocity), _acc_ (acceleration), _mass_, or _charge_ (electric charge) without any additional input from the user. These attributes are commonly needed in physics simulations. In GlowScript code, the user can easily add them as needed, but in GlowScript blocks, the user does not have this freedom, so commonly added attributes have been provided in the structure of GlowScript Blocks.
 
 ### vel
 _vel_ requires a vector input and has the default value `vector(0, 0, 0)`.
