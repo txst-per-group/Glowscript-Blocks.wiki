@@ -55,6 +55,6 @@ Additional series blocks can be added underneath the series block that was inclu
 ![one display two graphs](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/graphs/one_display_two_graphs.png)
 
 # Multiple graphs on multiple sets of axes
-In this example, two displays will be created, with two graphs on the first display, and two more graphs on the second display.
+In this example, two displays will be created, "MyGraphPaperA" and "MyGraphPaperB", with two graphs on A, and two more graphs on B.
 
 ![two displays four graphs](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/graphs/two_displays_four_graphs.png)
