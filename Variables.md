@@ -142,3 +142,28 @@ There is also some text data (green) and some Boolean data (purple) associated w
 
 ## Set data in an existing shape variable
 
+Select the *set item to* block, and choose "Ball" from the menu.
+
+![set Ball](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball.png)
+
+The shape itself cannot be edited, but the data stored as its attributes can be edited. Click on the menu that says "sphere".
+
+![set Ball menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_menu.png)
+
+In this example, the user wants to edit only the y component of Ball's position. The user selects "pos" from the menu under "sphere", and then selects "y" from the menu under "vector". 
+
+![set Ball pos](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_pos.png)
+
+![set Ball pos y](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_pos_y.png)
+
+Note that the block changes color from yellow (shape) to blue (vector) to turquoise (number). 
+
+The user sets the y component to 4 by attaching a number block. 
+
+![set Ball pos y number](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_pos_y_number.png)
+
+The user can then verify that the data has been changed by printing the position of the Ball.
+
+![print Ball pos](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/print_Ball_pos.png)
+
+which prints: <0, 4, 0>
