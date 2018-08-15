@@ -15,4 +15,5 @@ The *rate* block **must** be included for any loop that involves redrawing 3D ob
 
 ![count with block](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/loops/count_with_block.png)
 
-Currently the *count with* block works only when the counting increment (the last input, after 'by') is a whole number. We are working to resolve the issue.
+(15 Aug 2018)
+Beware!: The *count with* block works only when the counting increment (the last input, after 'by') is a whole number. We are working to address the issue, perhaps only by providing a more help message than "F.compile is not a function".
