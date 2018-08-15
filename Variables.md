@@ -150,9 +150,11 @@ The shape itself cannot be edited, but the data stored as its attributes can be 
 
 ![set Ball menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_menu.png)
 
-In this example, the user wants to edit only the y component of Ball's position. The user selects "pos" from the menu under "sphere", and then selects "y" from the menu under "vector". 
+In this example, the user wants to edit only the y component of Ball's position. The user selects "pos" from the menu under "sphere",  
 
 ![set Ball pos](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_pos.png)
+
+and then selects "y" from the menu under "vector".
 
 ![set Ball pos y](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_pos_y.png)
 
