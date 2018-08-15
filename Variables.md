@@ -83,3 +83,42 @@ The user can then verify that the data has been changed by printing the vector.
 which prints: <7, 2, 9>
 
 # Shape variables
+## Set a variable to a shape
+To set a variable equal to a shape, start with the *set item* block. The block is gray at first because no data is assigned to it.
+
+![set item](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_item.png)
+
+Click on *item* to reveal the menu below.
+
+![set item menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_item_menu.png)
+
+The menu reveals all of the variables that have been assigned so far in the program. In this example, no variables have been assigned yet. 
+
+Choose a name for the new variable. In this case, the user has named the new variable "Ball".
+
+![set with new name Ball](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_with_new_name_Ball.png)
+
+Attach a *sphere* block to the set variable block to assign the shape to the variable.
+
+![attach shape](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/attach_shape.png)
+
+## Get data from a shape variable
+
+To retrieve, or "get", data from a variable, drag the *item* block into the workspace. The block is gray at first because the data is not yet selected, so the type of data (which is shown by the color of the block) is not known yet.
+
+![get item](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_item.png)
+
+Click on *item* to reveal the menu, which includes the names of all assigned variables so far.
+
+![get item menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_item_menu.png)
+
+The name "Ball" appears in the menu because this variable was assigned in the steps above. Select "Ball" from the menu.
+
+![select MyVector](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/select_myvector.png)
+
+The block turns yellow, which is the shape color, because the variable Ball has been assigned to a shape. The shape itself is not useful, but its attributes are useful. Click on the menu that says "sphere". 
+
+All of the attribute data for this shape are now available to use. If the user clicks on position, the block will turn blue, because position is a vector. You might also click on "vector" to select only one component, as explained [above](). If the user clicks on mass, the block will turn turquoise, because mass is a number. There is also some text data (green) and some Boolean data (purple) associated with the shape.
+
+## Set data in an existing shape variable
+
