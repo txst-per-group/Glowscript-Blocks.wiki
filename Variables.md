@@ -116,9 +116,29 @@ The name "Ball" appears in the menu because this variable was assigned in the st
 
 ![select MyVector](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/select_myvector.png)
 
-The block turns yellow, which is the shape color, because the variable Ball has been assigned to a shape. The shape itself is not useful, but its attributes are useful. Click on the menu that says "sphere". 
+The block turns yellow, which is the shape color, because the variable Ball has been assigned to a shape. 
 
-All of the attribute data for this shape are now available to use. If the user clicks on position, the block will turn blue, because position is a vector. You might also click on "vector" to select only one component, as explained [above](). If the user clicks on mass, the block will turn turquoise, because mass is a number. There is also some text data (green) and some Boolean data (purple) associated with the shape.
+![select Ball](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/select_Ball.png)
+
+The shape itself is not useful, but its attributes are useful. Click on the menu that says "sphere". 
+
+![Ball change selection](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/Ball_change_sel.png)
+
+All of the attribute data for this shape is now available to use. If the user clicks on "pos" (position), the block will turn blue, because position is a vector. 
+
+![get Ball pos vector](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_Ball_pos_vector.png)
+
+You might also click on the "vector" to select only one component, as explained [above](https://github.com/txst-per-group/Glowscript-Blocks/wiki/Variables#get-data-from-a-vector-variable). 
+
+![get Ball pos menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_Ball_pos_menu.png)
+
+![get Ball pos x](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_Ball_pos_x.png)
+
+If the user clicks on mass instead of position, the block will turn turquoise, because mass is a number. 
+
+![get Ball mass](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_Ball_mass.png)
+
+There is also some text data (green) and some Boolean data (purple) associated with the shape.
 
 ## Set data in an existing shape variable
 
