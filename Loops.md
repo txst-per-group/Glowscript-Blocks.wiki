@@ -10,3 +10,6 @@ The *rate* block requires a number as input.
 The *rate* block **must** be included for any loop that involves redrawing 3D objects.
 
 [GlowScript help for *rate*](http://www.glowscript.org/docs/VPythonDocs/rate.html)
+
+## count with
+Currently the *count with* block works only when the counting increment (the last input) is a whole number. We are working to resolve the issue.
