@@ -1,4 +1,85 @@
 # Overview of Variables
-The *Variables* blocks in GlowScript blocks are in some cases very similar to those in the original Google Blockly library. [Basic help with *Variables* blocks](https://github.com/google/blockly/wiki/Variables) 
+The *Variables* blocks in GlowScript blocks are in some cases very similar to those in the original Google Blockly library. 
 
-Because GlowScript Blocks uses *Shapes* blocks, using *Variables* blocks becomes a little more complicated when the variables refer to shapes or the data stored in their attributes. The help offered here is focused on the interaction between *Variables* and *Shapes* blocks. 
+[Google Blockly help for *Variables* blocks](https://github.com/google/blockly/wiki/Variables) 
+
+Using *Variables* blocks in GlowScript Blocks is a little more complicated than it is in Google Blockly, for two reasons:
+1. Some variables in GlowScript Blocks are vectors. Vectors have three components, and sometimes you want to use or edit only one of the components.
+2. GlowScript Blocks has shapes, and shapes have attributes. Sometimes you want to use or edit the data in only one attribute of a shape. Furthermore, sometimes this attribute is a vector. See number 1.
+
+The help offered here focuses on the issues that users need to understand to manage variables specifically in GlowScript Blocks.
+
+# Vector variables
+## Set a variable to a vector
+
+To set a variable equal to a vector, start with the *set item* block. The block is gray at first because no data is assigned to it.
+
+![set item](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_item.png)
+
+Click on *item* to reveal the menu below.
+
+![set item menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_item_menu.png)
+
+The menu reveals all of the variables that have been assigned so far in the program. In this example, no variables have been assigned yet. 
+
+Choose a name for the new variable. In this case, the user has named the new variable "MyVector".
+
+![set with new name](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_with_new_name.png)
+
+Attach a vector to the set variable block to assign the data to the variable.
+
+![attach data](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/attach_data.png)
+
+## Get data from a vector variable
+
+To retrieve, or "get", data from a variable, drag the *item* block into the workspace. The block is gray at first because the data is not yet selected, so the type of data (which is shown by the color of the block) is not known yet.
+
+![get item](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_item.png)
+
+Click on *item* to reveal the menu, which includes the names of all assigned variables so far.
+
+![get item menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_item_menu.png)
+
+The name "MyVector" appears in the menu because this variable was assigned in the steps above. Select "MyVector" from the menu.
+
+![select MyVector](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/select_myvector.png)
+
+The block turns blue, which is the vector color, because the variable MyVector has been assigned to vector data. Now, you might want to get the whole vector or only one component. Click on the menu that says "vector".
+
+![MyVector change selection](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/myvector_change_sel.png)
+
+Select the exact data that you want. In this example, the user wants only the x component.
+
+![get MyVector x](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_myvector_x.png)
+
+The block changes color to turquoise, because now the block represents a single number: the x component of MyVector. To verify that the block represents this number, you can print this variable.
+
+![print MyVector x](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/print_myvector_x.png)
+
+which prints: 7
+
+## Set data in an existing vector variable
+
+Select the *set item to* block, and choose "MyVector" from the menu.
+
+![set MyVector](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_myvector.png)
+
+Click on "vector" to see the component menu.
+
+![set MyVector menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_myvector_menu.png)
+
+In this example, the user wants to edit only the y component of MyVector. Note that the block changes color from blue (vector) to turquoise (number). 
+
+![set MyVector y](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_myvector_y.png)
+
+The user sets the y component to 2 by attaching a number block. 
+
+![set MyVector new number](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_myvector_y_number.png)
+
+The user can then verify that the data has been changed by printing the vector.
+
+![print MyVector new](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/print_myvector_new.png)
+
+which prints: <7, 2, 9>
+
+# Shape variables
