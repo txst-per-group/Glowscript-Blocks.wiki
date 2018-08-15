@@ -48,11 +48,11 @@ The block turns blue, which is the vector color, because the variable MyVector h
 
 ![MyVector change selection](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/myvector_change_sel.png)
 
-Select the exact data that you want. In this example, the user wants only the x component.
+Select the exact data that you want. In this example, the user wants only the *x* component.
 
 ![get MyVector x](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/get_myvector_x.png)
 
-The block changes color to turquoise, because now the block represents a single number: the x component of MyVector. To verify that the block represents this number, you can print this variable.
+The block changes color to turquoise, because now the block represents a single number: the *x* component of MyVector. To verify that the block represents this number, you can print this variable.
 
 ![print MyVector x](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/print_myvector_x.png)
 
@@ -68,11 +68,11 @@ Click on "vector" to see the component menu.
 
 ![set MyVector menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_myvector_menu.png)
 
-In this example, the user wants to edit only the y component of MyVector. Note that the block changes color from blue (vector) to turquoise (number). 
+In this example, the user wants to edit only the *y* component of MyVector. Note that the block changes color from blue (vector) to turquoise (number). 
 
 ![set MyVector y](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_myvector_y.png)
 
-The user sets the y component to 2 by attaching a number block. 
+The user sets the *y* component to 2 by attaching a number block. 
 
 ![set MyVector new number](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_myvector_y_number.png)
 
@@ -150,7 +150,7 @@ The shape itself cannot be edited, but the data stored as its attributes can be 
 
 ![set Ball menu](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_menu.png)
 
-In this example, the user wants to edit only the y component of Ball's position. The user selects "pos" from the menu under "sphere",  
+In this example, the user wants to edit only the *y* component of Ball's position. The user selects "pos" from the menu under "sphere",  
 
 ![set Ball pos](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_pos.png)
 
@@ -160,7 +160,7 @@ and then selects "y" from the menu under "vector".
 
 Note that the block changes color from yellow (shape) to blue (vector) to turquoise (number). 
 
-The user sets the y component to 4 by attaching a number block. 
+The user sets the *y* component to 4 by attaching a number block. 
 
 ![set Ball pos y number](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/variables/set_Ball_pos_y_number.png)
 
