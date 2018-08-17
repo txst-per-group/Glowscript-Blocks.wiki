@@ -25,14 +25,14 @@ The printed result is:
 
 <1, 0, 0>
 
-[GlowScript help on color](http://www.glowscript.org/docs/GlowScriptDocs/color.html)
+[GlowScript help for color](http://www.glowscript.org/docs/GlowScriptDocs/color.html)
 
 ## texture
 Click on the current texture to reveal a menu of available textures.
 
 ![textures](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/color/textures.png)
 
-[GlowScript help on textures](http://www.glowscript.org/docs/GlowScriptDocs/textures.html)
+[GlowScript help for textures](http://www.glowscript.org/docs/GlowScriptDocs/textures.html)
 
 ## scene color
 The *scene color* block sets the color of the background in the 3D object display. Click on the colored rectangle to reveal some easily accessible color options in the color picker. 
@@ -47,4 +47,4 @@ Example:
 
 This RGB vector results in a raspberry-beret color.
 
-[GlowScript help on scene / canvas](http://www.glowscript.org/docs/GlowScriptDocs/canvas.html)
+[GlowScript help for scene / canvas](http://www.glowscript.org/docs/GlowScriptDocs/canvas.html)
