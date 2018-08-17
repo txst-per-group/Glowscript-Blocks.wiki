@@ -112,7 +112,7 @@ The *ln* block returns the [natural logarithm](https://en.wikipedia.org/wiki/Nat
 The *log10* returns the base ten logarithm, or [common logarithm](https://en.wikipedia.org/wiki/Common_logarithm) of a non-negative (zero or positive) number. 
 ### e^
 The *e^* block takes any number as input and returns the [mathematical constant e](https://en.wikipedia.org/wiki/E_(mathematical_constant)) raised to the power of the input number.
-### !
+### ! (factorial)
 The *!* block returns the [factorial](https://en.wikipedia.org/wiki/Factorial) of the input number. The input must be a non-negative integer (i.e., 0, 1, 2, 3...)
 ### 10^
 The *10^* block takes any number as input and returns [10 raised to the power](https://en.wikipedia.org/wiki/Power_of_10) of the input number.
