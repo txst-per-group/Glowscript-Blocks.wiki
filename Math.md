@@ -9,7 +9,7 @@ Enter an integer (positive, negative, or zero) or a decimal number. Fractions ca
 ![sing num dec](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/math/sing_num_dec.png)
 ![sing num neg](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/math/sing_num_neg.png)
 
-## double-input arithmetic
+## Arithmetic involving two inputs (number or vector)
 Click the operator sign to select different options:
 - \+ (add)
 - \- (subtract)
@@ -96,7 +96,7 @@ For example, 11 / 4 is 2 with a remainder of 3, so the block shown below would o
 
 ![remainder block](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/math/remainder_block.png)
 
-## single-input arithmetic
+## Arithmetic involving one number input
 
 ![single input arith](https://github.com/txst-per-group/Glowscript-Blocks/blob/develop/images/math/single_input_arith_block.png)
 
